@@ -1,0 +1,6 @@
+Conveyor Belt Maintenance (sample document)
+
+Weekly inspection: check belt tension, belt tracking and the condition of the belt edges.
+Listen for unusual noise from rollers and bearings.
+
+Monthly inspection: check roller alignment, lubricate bearings as specified by the manufacturer and tighten loose mounting bolts.

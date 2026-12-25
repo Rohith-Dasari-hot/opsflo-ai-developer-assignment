@@ -1,0 +1,5 @@
+Machine Safety Instructions (sample document)
+
+Before any repair: stop the machine, isolate all energy sources, apply lockout/tagout and verify that the machine cannot start.
+Wear the required protective equipment.
+Never remove guards while the machine is running. Refit all guards before restarting.

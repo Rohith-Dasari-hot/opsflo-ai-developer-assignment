@@ -1,0 +1,200 @@
+[
+    {
+        "time": "2026-12-25T04:34:22+00:00",
+        "question": "How do I inspect a conveyor belt each week?",
+        "retrieved_chunks": [
+            {
+                "source": "conveyor_maintenance.txt",
+                "text": "Conveyor Belt Maintenance (sample document)\n\nWeekly inspection: check belt tension, belt tracking and the condition of the belt edges.\nListen for unusual noise from rollers and bearings.\n\nMonthly inspection: check roller alignment, lubricate bearings as specified by the manufacturer and tighten loose mounting bolts.",
+                "distance": 0.2343
+            },
+            {
+                "source": "troubleshooting.txt",
+                "text": "Troubleshooting Guide (sample document)\n\nConveyor belt vibration: possible causes are incorrect belt tension, misaligned rollers, worn bearings or material built up on rollers.\nStop the conveyor and isolate power before inspecting these parts.",
+                "distance": 0.5185
+            },
+            {
+                "source": "machine_safety.txt",
+                "text": "Machine Safety Instructions (sample document)\n\nBefore any repair: stop the machine, isolate all energy sources, apply lockout/tagout and verify that the machine cannot start.\nWear the required protective equipment.\nNever remove guards while the machine is running. Refit all guards before restarting.",
+                "distance": 0.8264
+            }
+        ],
+        "answer": "To inspect a conveyor belt each week, follow these steps:\n\n1. **Check belt tension** \u2013 ensure the belt is neither too loose nor too tight.  \n2. **Check belt tracking** \u2013 verify that the belt is running straight and centered on the rollers.  \n3. **Inspect the condition of the belt edges** \u2013 look for wear, cuts, or damage.  \n4. **Listen for unusual noise** \u2013 pay attention to any abnormal sounds from the rollers or bearings, which may indicate misalignment or wear.\n\nThese actions are outlined in the *Conveyor Belt Maintenance* document.  \n\nSource: **conveyor_maintenance.txt**"
+    },
+    {
+        "time": "2026-12-25T04:34:24+00:00",
+        "question": "Why is my conveyor belt vibrating?",
+        "retrieved_chunks": [
+            {
+                "source": "troubleshooting.txt",
+                "text": "Troubleshooting Guide (sample document)\n\nConveyor belt vibration: possible causes are incorrect belt tension, misaligned rollers, worn bearings or material built up on rollers.\nStop the conveyor and isolate power before inspecting these parts.",
+                "distance": 0.1547
+            },
+            {
+                "source": "conveyor_maintenance.txt",
+                "text": "Conveyor Belt Maintenance (sample document)\n\nWeekly inspection: check belt tension, belt tracking and the condition of the belt edges.\nListen for unusual noise from rollers and bearings.\n\nMonthly inspection: check roller alignment, lubricate bearings as specified by the manufacturer and tighten loose mounting bolts.",
+                "distance": 0.4173
+            },
+            {
+                "source": "troubleshooting.txt",
+                "text": "Motor overheating: possible causes are overload, blocked ventilation or a failing bearing. Stop the motor if there is smoke or a burning smell and call a qualified electrician.",
+                "distance": 0.7162
+            }
+        ],
+        "answer": "Possible causes of the vibration are:\n\n- Incorrect belt tension  \n- Misaligned rollers  \n- Worn bearings  \n- Material built up on the rollers  \n\nStop the conveyor and isolate power before inspecting these parts.  \n\nSource: **troubleshooting.txt**"
+    },
+    {
+        "time": "2026-12-25T04:34:25+00:00",
+        "question": "What should I do before repairs?",
+        "retrieved_chunks": [
+            {
+                "source": "machine_safety.txt",
+                "text": "Machine Safety Instructions (sample document)\n\nBefore any repair: stop the machine, isolate all energy sources, apply lockout/tagout and verify that the machine cannot start.\nWear the required protective equipment.\nNever remove guards while the machine is running. Refit all guards before restarting.",
+                "distance": 0.5643
+            },
+            {
+                "source": "conveyor_maintenance.txt",
+                "text": "Conveyor Belt Maintenance (sample document)\n\nWeekly inspection: check belt tension, belt tracking and the condition of the belt edges.\nListen for unusual noise from rollers and bearings.\n\nMonthly inspection: check roller alignment, lubricate bearings as specified by the manufacturer and tighten loose mounting bolts.",
+                "distance": 0.6908
+            },
+            {
+                "source": "troubleshooting.txt",
+                "text": "Motor overheating: possible causes are overload, blocked ventilation or a failing bearing. Stop the motor if there is smoke or a burning smell and call a qualified electrician.",
+                "distance": 0.776
+            }
+        ],
+        "answer": "Before you start any repair work, you should:\n\n1. Stop the machine.  \n2. Isolate all energy sources.  \n3. Apply lockout/tagout.  \n4. Verify that the machine cannot start.  \n5. Wear the required protective equipment.  \n\nSource: **machine_safety.txt**"
+    },
+    {
+        "time": "2026-12-25T04:34:26+00:00",
+        "question": "What should be checked monthly on a conveyor?",
+        "retrieved_chunks": [
+            {
+                "source": "conveyor_maintenance.txt",
+                "text": "Conveyor Belt Maintenance (sample document)\n\nWeekly inspection: check belt tension, belt tracking and the condition of the belt edges.\nListen for unusual noise from rollers and bearings.\n\nMonthly inspection: check roller alignment, lubricate bearings as specified by the manufacturer and tighten loose mounting bolts.",
+                "distance": 0.4384
+            },
+            {
+                "source": "troubleshooting.txt",
+                "text": "Troubleshooting Guide (sample document)\n\nConveyor belt vibration: possible causes are incorrect belt tension, misaligned rollers, worn bearings or material built up on rollers.\nStop the conveyor and isolate power before inspecting these parts.",
+                "distance": 0.7266
+            },
+            {
+                "source": "machine_safety.txt",
+                "text": "Machine Safety Instructions (sample document)\n\nBefore any repair: stop the machine, isolate all energy sources, apply lockout/tagout and verify that the machine cannot start.\nWear the required protective equipment.\nNever remove guards while the machine is running. Refit all guards before restarting.",
+                "distance": 0.8785
+            }
+        ],
+        "answer": "Monthly, you should inspect the conveyor for:\n\n- **Roller alignment**  \n- **Lubricate bearings** (as specified by the manufacturer)  \n- **Tighten any loose mounting bolts**  \n\nSource: **conveyor_maintenance.txt**"
+    },
+    {
+        "time": "2026-12-25T04:34:27+00:00",
+        "question": "What can cause a motor to overheat?",
+        "retrieved_chunks": [
+            {
+                "source": "troubleshooting.txt",
+                "text": "Motor overheating: possible causes are overload, blocked ventilation or a failing bearing. Stop the motor if there is smoke or a burning smell and call a qualified electrician.",
+                "distance": 0.3166
+            },
+            {
+                "source": "troubleshooting.txt",
+                "text": "Troubleshooting Guide (sample document)\n\nConveyor belt vibration: possible causes are incorrect belt tension, misaligned rollers, worn bearings or material built up on rollers.\nStop the conveyor and isolate power before inspecting these parts.",
+                "distance": 0.7412
+            },
+            {
+                "source": "machine_safety.txt",
+                "text": "Machine Safety Instructions (sample document)\n\nBefore any repair: stop the machine, isolate all energy sources, apply lockout/tagout and verify that the machine cannot start.\nWear the required protective equipment.\nNever remove guards while the machine is running. Refit all guards before restarting.",
+                "distance": 0.7986
+            }
+        ],
+        "answer": "Motor overheating can be caused by overload, blocked ventilation, or a failing bearing.  \nSource: **troubleshooting.txt**"
+    },
+    {
+        "time": "2026-12-25T04:34:29+00:00",
+        "question": "Can I remove guards while the machine runs?",
+        "retrieved_chunks": [
+            {
+                "source": "machine_safety.txt",
+                "text": "Machine Safety Instructions (sample document)\n\nBefore any repair: stop the machine, isolate all energy sources, apply lockout/tagout and verify that the machine cannot start.\nWear the required protective equipment.\nNever remove guards while the machine is running. Refit all guards before restarting.",
+                "distance": 0.4722
+            },
+            {
+                "source": "conveyor_maintenance.txt",
+                "text": "Conveyor Belt Maintenance (sample document)\n\nWeekly inspection: check belt tension, belt tracking and the condition of the belt edges.\nListen for unusual noise from rollers and bearings.\n\nMonthly inspection: check roller alignment, lubricate bearings as specified by the manufacturer and tighten loose mounting bolts.",
+                "distance": 0.8882
+            },
+            {
+                "source": "troubleshooting.txt",
+                "text": "Troubleshooting Guide (sample document)\n\nConveyor belt vibration: possible causes are incorrect belt tension, misaligned rollers, worn bearings or material built up on rollers.\nStop the conveyor and isolate power before inspecting these parts.",
+                "distance": 1.0032
+            }
+        ],
+        "answer": "No. According to the machine safety instructions, you must never remove guards while the machine is running. Refit all guards before restarting.  \nSource: **machine_safety.txt**"
+    },
+    {
+        "time": "2026-12-25T04:34:30+00:00",
+        "question": "What should I do if a motor smells of burning?",
+        "retrieved_chunks": [
+            {
+                "source": "troubleshooting.txt",
+                "text": "Motor overheating: possible causes are overload, blocked ventilation or a failing bearing. Stop the motor if there is smoke or a burning smell and call a qualified electrician.",
+                "distance": 0.4583
+            },
+            {
+                "source": "machine_safety.txt",
+                "text": "Machine Safety Instructions (sample document)\n\nBefore any repair: stop the machine, isolate all energy sources, apply lockout/tagout and verify that the machine cannot start.\nWear the required protective equipment.\nNever remove guards while the machine is running. Refit all guards before restarting.",
+                "distance": 0.7455
+            },
+            {
+                "source": "troubleshooting.txt",
+                "text": "Troubleshooting Guide (sample document)\n\nConveyor belt vibration: possible causes are incorrect belt tension, misaligned rollers, worn bearings or material built up on rollers.\nStop the conveyor and isolate power before inspecting these parts.",
+                "distance": 0.7997
+            }
+        ],
+        "answer": "Stop the motor immediately and call a qualified electrician.  \nSource: **troubleshooting.txt**"
+    },
+    {
+        "time": "2026-12-25T04:34:31+00:00",
+        "question": "What is the procedure for sensor calibration?",
+        "retrieved_chunks": [
+            {
+                "source": "conveyor_maintenance.txt",
+                "text": "Conveyor Belt Maintenance (sample document)\n\nWeekly inspection: check belt tension, belt tracking and the condition of the belt edges.\nListen for unusual noise from rollers and bearings.\n\nMonthly inspection: check roller alignment, lubricate bearings as specified by the manufacturer and tighten loose mounting bolts.",
+                "distance": 0.7137
+            },
+            {
+                "source": "machine_safety.txt",
+                "text": "Machine Safety Instructions (sample document)\n\nBefore any repair: stop the machine, isolate all energy sources, apply lockout/tagout and verify that the machine cannot start.\nWear the required protective equipment.\nNever remove guards while the machine is running. Refit all guards before restarting.",
+                "distance": 0.8943
+            },
+            {
+                "source": "troubleshooting.txt",
+                "text": "Troubleshooting Guide (sample document)\n\nConveyor belt vibration: possible causes are incorrect belt tension, misaligned rollers, worn bearings or material built up on rollers.\nStop the conveyor and isolate power before inspecting these parts.",
+                "distance": 0.8996
+            }
+        ],
+        "answer": "The documents do not contain enough information to answer this.  \nconveyor_maintenance.txt"
+    },
+    {
+        "time": "2026-12-25T04:34:33+00:00",
+        "question": "Who invented the telephone?",
+        "retrieved_chunks": [
+            {
+                "source": "troubleshooting.txt",
+                "text": "Troubleshooting Guide (sample document)\n\nConveyor belt vibration: possible causes are incorrect belt tension, misaligned rollers, worn bearings or material built up on rollers.\nStop the conveyor and isolate power before inspecting these parts.",
+                "distance": 0.9971
+            },
+            {
+                "source": "machine_safety.txt",
+                "text": "Machine Safety Instructions (sample document)\n\nBefore any repair: stop the machine, isolate all energy sources, apply lockout/tagout and verify that the machine cannot start.\nWear the required protective equipment.\nNever remove guards while the machine is running. Refit all guards before restarting.",
+                "distance": 1.0072
+            },
+            {
+                "source": "troubleshooting.txt",
+                "text": "Motor overheating: possible causes are overload, blocked ventilation or a failing bearing. Stop the motor if there is smoke or a burning smell and call a qualified electrician.",
+                "distance": 1.0081
+            }
+        ],
+        "answer": "The documents do not contain enough information to answer this.  \ntroubleshooting.txt"
+    }
+]

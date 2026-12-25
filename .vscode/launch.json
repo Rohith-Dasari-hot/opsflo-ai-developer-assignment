@@ -1,0 +1,11 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {"name": "App 1: Maintenance Agent", "type": "debugpy", "request": "launch",
+     "program": "${workspaceFolder}/task-1-maintenance-agent/main.py",
+     "cwd": "${workspaceFolder}/task-1-maintenance-agent", "console": "integratedTerminal"},
+    {"name": "App 2: RAG Assistant", "type": "debugpy", "request": "launch",
+     "program": "${workspaceFolder}/task-4-rag-assistant/main.py",
+     "cwd": "${workspaceFolder}/task-4-rag-assistant", "console": "integratedTerminal"}
+  ]
+}

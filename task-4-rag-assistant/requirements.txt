@@ -1,0 +1,6 @@
+groq
+python-dotenv
+langchain-text-splitters
+langchain-chroma
+langchain-huggingface
+sentence-transformers

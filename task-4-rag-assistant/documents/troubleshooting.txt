@@ -1,0 +1,6 @@
+Troubleshooting Guide (sample document)
+
+Conveyor belt vibration: possible causes are incorrect belt tension, misaligned rollers, worn bearings or material built up on rollers.
+Stop the conveyor and isolate power before inspecting these parts.
+
+Motor overheating: possible causes are overload, blocked ventilation or a failing bearing. Stop the motor if there is smoke or a burning smell and call a qualified electrician.

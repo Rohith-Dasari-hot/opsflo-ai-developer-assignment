@@ -1,0 +1,44 @@
+[
+    {
+        "complaint": "Motor wiring is damaged",
+        "category": "Electrical",
+        "priority": "High",
+        "reason": "Motor wiring damaged",
+        "id": 3
+    },
+    {
+        "complaint": "Conveyor belt is making unusual noises",
+        "category": "Mechanical",
+        "priority": "Medium",
+        "reason": "Unusual belt noise indicating potential wear",
+        "id": 4
+    },
+    {
+        "complaint": "Temperature sensor is not responding",
+        "category": "Sensor",
+        "priority": "Medium",
+        "reason": "Temperature sensor not responding",
+        "id": 5
+    },
+    {
+        "complaint": "Machine has stopped due to overheating",
+        "category": "Electrical",
+        "priority": "High",
+        "reason": "Machine stopped due to overheating",
+        "id": 6
+    },
+    {
+        "complaint": "Something is wrong with the machine",
+        "category": "Unknown",
+        "priority": "Low",
+        "reason": "Insufficient information to determine fault.",
+        "id": 7
+    },
+    {
+        "complaint": "There is a slight rattle from a loose cover",
+        "category": "Mechanical",
+        "priority": "Low",
+        "reason": "Loose cover causing a slight rattle.",
+        "id": 8
+    }
+]
